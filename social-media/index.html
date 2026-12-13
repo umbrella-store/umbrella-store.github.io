@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Social Media Influences Modern Business</title>
+<meta name="description" content="Group presentation by Mwben Nawzad, Haval Maqsud, Yosuf Yaqwb and Shahzad Emad, supervised by Dr. Srwa.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23fff' stroke='%23e6261f' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a class presentation, clear and confident, readable from the back row
+   IDEA a metro map: the talk is one line and every section is a station on it
+   PICTURE the route map of all eight stops on the cover; the coloured line runs down every section
+   COLOUR white ground, black ink, line colours red blue amber green; night #0e1116
+   TYPE Figtree 800 for figures and titles, Figtree for text
+   LAYOUT title across the top, map full width beneath; sections hang off the line; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#56606c,#9ba5b3);--soft:light-dark(#f1f2ef,#181c23);--rule:light-dark(#dcdfe2,#2b313b);--red:#e6261f;--blue:light-dark(#0a5cff,#4a85ff);--amber:#ffb400;--green:light-dark(#00a05a,#1fbf73)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@supports not (color:light-dark(#fff,#000)){:root{--bg:#fff;--ink:#111418;--mute:#56606c;--soft:#f1f2ef;--rule:#dcdfe2;--blue:#0a5cff;--green:#00a05a}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--ink:#eef1f5;--mute:#9ba5b3;--soft:#181c23;--rule:#2b313b;--blue:#4a85ff;--green:#1fbf73}}:root[data-theme=dark]{--bg:#0e1116;--ink:#eef1f5;--mute:#9ba5b3;--soft:#181c23;--rule:#2b313b;--blue:#4a85ff;--green:#1fbf73}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,3.6vw,3rem);max-width:20em}
+p,ul,dl,dd{margin:0;padding:0}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:78rem;margin-inline:auto}
+.big{font-weight:800;font-size:clamp(2.5rem,5vw,4.2rem);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:0;border-radius:22px;background:var(--ink);color:var(--bg);font:700 1rem Figtree,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--blue);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--bg);border-bottom:1px solid var(--rule)}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{font-weight:800;color:var(--ink);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;padding:10px 10px;border-radius:8px;color:var(--mute);font-weight:600;font-size:.92rem;text-decoration:none}
+.links a:hover{color:var(--ink);background:var(--soft)}
+@media(max-width:900px){.bar{flex-wrap:wrap;padding-top:8px}.brand{flex:1}.links{order:3;flex-basis:100%;margin-inline:-10px}}
+</style>
+<header class="top band">
+  <div class="wrap bar">
+    <a class="brand" href="#cover">Social media &amp; business</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#market">Market</a><a href="#commerce">Commerce</a><a href="#acquisition">Acquisition</a><a href="#creators">Creators</a><a href="#platforms">Platforms</a><a href="#service">Service</a><a href="#ai">AI</a><a href="#summary">Takeaways</a><a href="#references">Sources</a>
+    </nav>
+    <button class="btn" data-present="" title="Present from the section you are reading">
+      <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0L12 7L0 14Z" fill="currentColor"/></svg>Present
+    </button>
+  </div>
+</header>
+
+<main>
+<style>
+.cover{padding-bottom:clamp(32px,5vw,64px)}
+.chead{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:32px 48px;align-items:end;padding-block:clamp(36px,6vw,72px) clamp(24px,3vw,36px)}
+.kick{font-weight:700;color:var(--mute);margin-bottom:14px}
+.cover h1{font-size:clamp(2.4rem,5.6vw,4.4rem)}
+.team{display:grid;gap:18px;border-left:3px solid var(--ink);padding-left:20px}
+.team dt{font-weight:700;color:var(--mute);font-size:.9rem;margin-bottom:4px}
+.team .ppl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px;font-weight:600}
+.team .sup dd{font-weight:600}
+.map{background:var(--soft);border-radius:18px;overflow:hidden}
+.map svg{display:block;width:100%}
+.map a{cursor:pointer}
+.map a:hover circle{fill:var(--ink)}
+.ml{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mst{fill:var(--soft);stroke:var(--ink)}
+.mt{stroke:var(--ink);stroke-linecap:round}
+.mn{fill:var(--ink);font-weight:700}
+.mf{fill:var(--mute)}
+.map text{paint-order:stroke;stroke:var(--soft);stroke-width:4px;stroke-linejoin:round}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
+@media(max-width:700px){.chead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide band cover" id="cover" data-t="Title">
+  <div class="wrap">
+    <div class="chead">
+      <div>
+        <p class="kick">Group presentation</p>
+        <h1>How Social Media Influences Modern Business</h1>
+      </div>
+      <dl class="team">
+        <div><dt>Prepared by</dt><dd class="ppl"><span>Mwben Nawzad</span><span>Haval Maqsud</span><span>Yosuf Yaqwb</span><span>Shahzad Emad</span></dd></div>
+        <div class="sup"><dt>Supervised by</dt><dd>Dr. Srwa</dd></div>
+      </dl>
+    </div>
+    <div class="map" id="map"><svg id="mapsvg" role="img" aria-label="Route map of the presentation: eight stations from market scale to takeaways"></svg></div>
+    <div class="cta">
+      <button class="btn" data-present="0"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0L12 7L0 14Z" fill="currentColor"/></svg>Start presentation</button>
+      <p class="mute">Arrow keys, space bar or swipe to move between slides. Esc to exit.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec .line{--pl:clamp(22px,3.5vw,52px);position:relative;max-width:78rem;margin-inline:auto;border-left:10px solid var(--c);padding:clamp(44px,6vw,88px) 0 clamp(44px,6vw,88px) var(--pl)}
+.stn{position:relative;display:flex;align-items:center;font-weight:800;font-size:1.05rem;margin-bottom:16px}
+.stn::before{content:"";position:absolute;left:calc(-1*var(--pl) - 21px);top:50%;margin-top:-16px;width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--ink)}
+.lede{font-size:1.12rem;color:var(--mute);max-width:40em;margin-top:14px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:40px}
+.item{display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.item:last-child{border-bottom:1px solid var(--rule)}
+.mid{font-weight:800;font-size:1.9rem;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.item strong{display:block}
+.rows{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:12px 16px;align-items:center}
+.rl{font-weight:600}
+.rl small{display:block;font-weight:400;color:var(--mute);font-size:.88rem}
+.rv{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.tr{display:flex;height:22px;background:var(--soft);border-radius:4px;overflow:hidden}
+.tr b{display:block;height:100%;background:var(--c)}
+.tr b.ink{background:var(--ink)}
+.tr b.ext{background:repeating-linear-gradient(135deg,var(--c) 0 3px,transparent 3px 7px)}
+.tr b.ink.ext{background:repeating-linear-gradient(135deg,var(--ink) 0 3px,transparent 3px 7px)}
+.tr b.lt{background:color-mix(in srgb,var(--c) 40%,var(--bg))}
+.note{font-size:.88rem;color:var(--mute);margin-top:12px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rows.wordy{grid-template-columns:minmax(0,1fr) max-content}.rows.wordy .rl{grid-column:1/-1;margin-bottom:-6px}.rows.wordy .sp{display:none}}
+html.present .slide.on .grow{animation:grow .9s .35s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(0)}}
+</style>
+
+<style>
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:32px;margin-top:44px}
+.fact{border-top:2px solid var(--ink);padding-top:20px}
+.fact .t{font-weight:700;font-size:1.1rem;margin-top:12px}
+.fact .big{font-size:clamp(2.8rem,6vw,4.8rem)}
+</style>
+<section class="slide band sec" id="market" style="--c:var(--red)" data-t="Market scale">
+  <div class="line">
+    <p class="stn">Market scale</p>
+    <h2>Social media operates as core commercial infrastructure</h2>
+    <p class="lede">Businesses anchor discovery, paid acquisition and direct checkout on social platforms.</p>
+    <div class="trio">
+      <div class="fact"><p class="big">5.79B</p><p class="t">User identities</p><p class="mute">Global social media reach in 2026.</p></div>
+      <div class="fact"><p class="big">$338.8B</p><p class="t">Global social ad spend</p><p class="mute">Worldwide advertising investment in 2026.</p></div>
+      <div class="fact"><p class="big">$586B</p><p class="t">Global social commerce</p><p class="mute">15.2% of all online sales in 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;max-width:25rem;aspect-ratio:1}
+.grid i{border-radius:3px;background:var(--rule)}
+.grid i.f{background:var(--c)}
+.grid i.p{background:linear-gradient(90deg,var(--c) 20%,var(--rule) 20%)}
+.share{display:flex;align-items:baseline;gap:14px;margin-top:18px;flex-wrap:wrap}
+html.present .grid{max-width:min(25rem,44vh)}
+html.present .ring{max-width:min(20rem,46vh)}
+</style>
+<section class="slide band sec" id="commerce" style="--c:var(--blue)" data-t="Social commerce">
+  <div class="line">
+    <p class="stn">Social commerce</p>
+    <h2>In-app shopping turns discovery into checkout</h2>
+    <div class="split">
+      <div>
+        <div class="item"><p class="mid">52%</p><p><strong>Product discovery</strong>of shoppers find new products on social media.</p></div>
+        <div class="item"><p class="mid">81%</p><p><strong>Impulse buying</strong>make spontaneous purchases multiple times a year.</p></div>
+        <div class="item"><p class="mid">$100B</p><p><strong>U.S. milestone</strong>Social commerce is forecast to pass $100B in the U.S. in 2026.</p></div>
+      </div>
+      <figure style="margin:0">
+        <div class="grid" id="grid" role="img" aria-label="100 squares, 15.2 of them filled: social commerce share of global online sales"></div>
+        <figcaption class="share"><span class="big">15.2%</span><span>of global online sales in 2026.<br><span class="mute">Each square is 1% of all online sales.</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:44px}
+.q{border-top:2px solid var(--ink);padding-top:20px}
+.q .t{font-weight:700;font-size:1.1rem;margin-top:10px}
+.meter{position:relative;height:14px;background:var(--soft);border-radius:7px;margin-top:16px}
+.meter b{display:block;height:100%;background:var(--c);border-radius:7px}
+.was{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--ink);border-radius:2px}
+.wasl{position:absolute;top:20px;font-size:.85rem;color:var(--mute);transform:translateX(-50%);white-space:nowrap}
+.q .rows{margin-top:14px;gap:8px 12px}
+.q .tr{height:14px}
+@media(max-width:700px){.quad{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide band sec" id="acquisition" style="--c:var(--amber)" data-t="Acquisition & ROI">
+  <div class="line">
+    <p class="stn">Acquisition &amp; ROI</p>
+    <h2>Social channels drive measurable customer acquisition</h2>
+    <div class="quad">
+      <div class="q"><p class="big">83%</p><p class="t">Primary acquisition</p><p class="mute">of marketers cite social as their top acquisition channel.</p><div class="meter"><b class="grow" style="width:83%"></b></div></div>
+      <div class="q"><p class="big">80%</p><p class="t">B2B lead engine</p><p class="mute">LinkedIn's share of all B2B social leads.</p><div class="meter"><b class="grow" style="width:80%"></b></div></div>
+      <div class="q"><p class="big">26%</p><p class="t">Paid social ROI</p><p class="mute">Ranks second, just behind website and SEO.</p>
+        <div class="rows"><span class="rl">Website &amp; SEO</span><span class="tr"><b class="grow ink" style="width:27%"></b></span><span class="rv">27%</span><span class="rl">Paid social</span><span class="tr"><b class="grow" style="width:26%"></b></span><span class="rv">26%</span></div>
+      </div>
+      <div class="q"><p class="big">71%</p><p class="t">Proven attribution</p><p class="mute">of marketers report measurable ROI, up from 63%.</p><div class="meter" style="margin-bottom:26px"><b class="grow" style="width:71%"></b><span class="was" style="left:63%"></span><span class="wasl" style="left:63%">63% before</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide band sec" id="creators" style="--c:var(--green)" data-t="Creator economy">
+  <div class="line">
+    <p class="stn">Creator economy</p>
+    <h2>Short-form video and creators lead ROI</h2>
+    <div class="split">
+      <figure style="margin:0">
+        <p class="big">$5.78</p>
+        <p style="font-weight:700;font-size:1.1rem;margin:10px 0 20px">Average return for every $1 spent on influencer marketing</p>
+        <div class="rows">
+          <span class="rl">Spent</span><span class="tr"><b class="grow ink" style="width:16.7%"></b></span><span class="rv">$1.00</span>
+          <span class="rl">Returned</span><span class="tr"><b class="grow" style="width:86.7%"></b><b class="grow ext" style="width:9.6%"></b></span><span class="rv">$5.20–$5.78</span>
+        </div>
+        <figcaption class="note">Bars on a $0–$6 scale; hatched part is the range between the low and high estimates.</figcaption>
+      </figure>
+      <div>
+        <div class="item"><p class="mid">36%</p><p><strong>Top format</strong>Short-form video delivers the highest marketer ROI.</p></div>
+        <div class="item"><p class="mid">$32.55B</p><p><strong>Creator scale</strong>Size of the global influencer marketing industry.</p></div>
+        <div class="item"><p class="mid">+60%</p><p><strong>Micro-influencers</strong>Accounts with 10K–50K followers drive higher engagement.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#plat{margin-top:40px;gap:14px 18px}
+#plat .tr{height:40px;border-radius:6px}
+#plat .tr b{background:color-mix(in srgb,var(--ink) 30%,var(--bg))}
+#plat .tr b.hi{background:var(--c)}
+#plat .rl{font-size:1.05rem;min-width:6.5rem}
+#plat .rv{font-size:1.25rem}
+.calls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;margin-top:36px}
+.calls div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:baseline;border-top:2px solid var(--ink);padding-top:16px}
+@media(max-width:700px){.calls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide band sec" id="platforms" style="--c:var(--red)" data-t="Platform benchmarks">
+  <div class="line">
+    <p class="stn">Platform benchmarks</p>
+    <h2>Engagement varies widely by platform</h2>
+    <p class="lede">Median engagement rate per post relative to reach (Buffer, March 2026).</p>
+    <div class="rows" id="plat" role="img" aria-label="Bar chart: LinkedIn 6.2%, Facebook 5.6%, Instagram 5.5%, TikTok 4.6%, Pinterest 4.0%, X 2.5%">
+      <span class="rl">LinkedIn</span><span class="tr"><b class="grow hi" style="width:88.6%"></b></span><span class="rv">6.2%</span>
+      <span class="rl">Facebook</span><span class="tr"><b class="grow" style="width:80.0%"></b></span><span class="rv">5.6%</span>
+      <span class="rl">Instagram</span><span class="tr"><b class="grow" style="width:78.6%"></b></span><span class="rv">5.5%</span>
+      <span class="rl">TikTok</span><span class="tr"><b class="grow" style="width:65.7%"></b></span><span class="rv">4.6%</span>
+      <span class="rl">Pinterest</span><span class="tr"><b class="grow" style="width:57.1%"></b></span><span class="rv">4.0%</span>
+      <span class="rl">X</span><span class="tr"><b class="grow" style="width:35.7%"></b></span><span class="rv">2.5%</span>
+    </div>
+    <div class="calls">
+      <div><p class="mid">6.2%</p><p><strong>LinkedIn leads.</strong> Highest median engagement rate in 2026.</p></div>
+      <div><p class="mid">2.5%</p><p><strong>X trails.</strong> Lowest median rate, though up 44% year on year.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hrs{margin-top:40px;gap:16px 18px}
+.hrs .tr{height:34px;border-radius:6px}
+.hrs .rv{font-size:1.25rem}
+.ax{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mute);margin-top:-6px}
+.gap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:44px}
+.gap h3{font-size:1.3rem;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.gap li{list-style:none;padding:12px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:700px){.gap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide band sec" id="service" style="--c:var(--blue)" data-t="Customer service">
+  <div class="line">
+    <p class="stn">Customer service</p>
+    <h2>Speed expectations outpace average brand response times</h2>
+    <div class="rows wordy hrs" role="img" aria-label="Reply times: customers on X expect 1 hour, brands average 4 to 5 hours, 76% expect a reply within 24 hours">
+      <span class="rl"><strong>Expected on X</strong><small>53% expect a 1-hour reply (72% of those complaining)</small></span><span class="tr"><b class="grow" style="width:4.17%"></b></span><span class="rv">1 h</span>
+      <span class="rl"><strong>Average brand reply</strong><small>What most brands actually deliver</small></span><span class="tr"><b class="grow ink" style="width:16.67%"></b><b class="grow ink ext" style="width:4.17%"></b></span><span class="rv">4–5 h</span>
+      <span class="rl"><strong>Same-day baseline</strong><small>76% expect a reply within 24 hours</small></span><span class="tr"><b class="grow lt" style="width:100%"></b></span><span class="rv">24 h</span>
+      <span class="sp"></span><span class="ax"><i>0 h</i><i>6 h</i><i>12 h</i><i>18 h</i><i>24 h</i></span><span class="sp"></span>
+    </div>
+    <div class="gap">
+      <div><h3>What customers expect</h3><ul>
+        <li><strong>Same-day baseline:</strong> 76% expect a reply within 24 hours.</li>
+        <li><strong>Real-time urgency:</strong> 53% expect a 1-hour reply on X (72% for complaints).</li>
+        <li><strong>AI openness:</strong> 69% accept AI for faster customer care.</li></ul></div>
+      <div><h3>The delivery gap</h3><ul>
+        <li><strong>Slow replies:</strong> average brands take 4 to 5 hours.</li>
+        <li><strong>Public churn risk:</strong> unanswered DMs push buyers to competitors.</li>
+        <li><strong>Siloed teams:</strong> marketing lacks dedicated support routing.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ring{position:relative;max-width:20rem;aspect-ratio:1;margin-inline:auto}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+html.present .slide.on .ring .arc{animation:arc 1.1s .35s cubic-bezier(.2,.7,.2,1) both}
+@keyframes arc{from{stroke-dasharray:0 314.16}}
+</style>
+<section class="slide band sec" id="ai" style="--c:var(--amber)" data-t="AI & operations">
+  <div class="line">
+    <p class="stn">AI &amp; operations</p>
+    <h2>AI and social listening reshape daily operations</h2>
+    <div class="split">
+      <figure style="margin:0">
+        <div class="ring">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" style="stroke:var(--soft)" stroke-width="14"/><circle class="arc" cx="60" cy="60" r="50" fill="none" style="stroke:var(--c)" stroke-width="14" stroke-linecap="round" stroke-dasharray="273.3 314.16"/></svg>
+          <div><p class="big">87%</p><p class="mute">of marketers</p></div>
+        </div>
+        <figcaption style="text-align:center;margin-top:14px"><strong>Generative AI adoption:</strong> 87% of marketers automate content and scheduling.</figcaption>
+      </figure>
+      <div>
+        <div class="item"><p class="mid">Sales</p><p><strong>Revenue-first metrics</strong>Focus shifts from likes to conversion rate.</p></div>
+        <div class="item"><p class="mid">Listen</p><p><strong>Proactive listening</strong>Real-time monitoring turns feedback into product updates.</p></div>
+        <div class="item"><p class="mid">&lt;1 h</p><p><strong>Unified care workflows</strong>AI triage helps lean teams meet sub-hour replies.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:44px;position:relative;padding-top:52px}
+.stops::before{content:"";position:absolute;left:0;right:0;top:11px;height:10px;border-radius:5px;background:var(--c)}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;top:-52px;left:0;width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--ink);box-sizing:border-box}
+.stop .n{font-weight:800;color:var(--mute);margin-bottom:6px}
+.stop h3{font-size:1.45rem;margin-bottom:10px}
+.ask{margin-top:52px;background:var(--green);color:#fff;border-radius:18px;padding:clamp(24px,4vw,48px)}
+.ask p:first-child{font-weight:700;margin-bottom:10px}
+.ask p:last-child{font-weight:800;font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+@media(max-width:700px){.stops{grid-template-columns:minmax(0,1fr);padding-top:0;padding-left:52px}.stops::before{left:11px;right:auto;top:0;bottom:0;width:10px;height:auto}.stop::before{top:0;left:-52px}}
+</style>
+<section class="slide band sec" id="summary" style="--c:var(--green)" data-t="Takeaways">
+  <div class="line">
+    <p class="stn">Summary</p>
+    <h2>Key takeaways for modern businesses</h2>
+    <div class="stops">
+      <div class="stop"><p class="n">Stop 1</p><h3>Treat social as a revenue channel</h3><p>Connect short-form video and creators to in-app checkout.</p></div>
+      <div class="stop"><p class="n">Stop 2</p><h3>Match platform to goal</h3><p>Use LinkedIn for B2B leads and visual networks for discovery.</p></div>
+      <div class="stop"><p class="n">Stop 3</p><h3>Close the response gap</h3><p>Pair unified inboxes with AI triage for fast DM answers.</p></div>
+    </div>
+    <div class="ask">
+      <p>Group discussion</p>
+      <p>Which social platform has influenced your own purchasing or brand trust the most?</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.refs{margin-top:36px;list-style:none}
+.refs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;padding:16px 0;border-top:1px solid var(--rule)}
+.refs li:last-child{border-bottom:1px solid var(--rule)}
+.refs a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}
+.refs a:hover{text-decoration:underline}
+@media(max-width:600px){.refs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide band sec" id="references" style="--c:var(--mute)" data-t="References">
+  <div class="line">
+    <p class="stn">References</p>
+    <h2>2026 industry sources and benchmarks</h2>
+    <ul class="refs">
+      <li><span><strong>Sprinklr (2026)</strong> — 25 key social media marketing statistics</span><a href="https://www.sprinklr.com" target="_blank" rel="noopener">sprinklr.com</a></li>
+      <li><span><strong>Coupler.io / Statista / eMarketer (2026)</strong> — Social commerce statistics</span><a href="https://blog.coupler.io" target="_blank" rel="noopener">blog.coupler.io</a></li>
+      <li><span><strong>HubSpot (2026)</strong> — Marketing statistics, trends and data</span><a href="https://www.hubspot.com" target="_blank" rel="noopener">hubspot.com</a></li>
+      <li><span><strong>BlazeHive / Buffer (2026)</strong> — Social media engagement benchmarks</span><a href="https://blazehive.io" target="_blank" rel="noopener">blazehive.io</a></li>
+      <li><span><strong>Influencer Marketing Hub / Sprout Social (2026)</strong> — Creator and ROI statistics</span><a href="https://sproutsocial.com" target="_blank" rel="noopener">sproutsocial.com</a></li>
+      <li><span><strong>Kayako &amp; Sprout Social (2026)</strong> — Social media customer service statistics</span><a href="https://kayako.com" target="_blank" rel="noopener">kayako.com</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{background:var(--ink);color:var(--bg);padding-block:36px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
+.foot p:first-child{font-weight:800;font-size:1.15rem}
+.foot .mute{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
+</style>
+<footer class="foot band">
+  <div class="wrap">
+    <div><p>How Social Media Influences Modern Business</p><p class="mute">Group presentation, 2026</p></div>
+    <div><p>Mwben Nawzad, Haval Maqsud, Yosuf Yaqwb and Shahzad Emad</p><p class="mute">Supervised by Dr. Srwa</p></div>
+  </div>
+</footer>
+
+<style>
+.pbar{display:none}
+html.present{font-size:clamp(13px,min(1.2vw,1.95vh),24px)}
+html.present .sec .line{padding-top:clamp(20px,4vh,64px);padding-bottom:clamp(20px,4vh,64px)}
+html.present .trio,html.present .quad,html.present .stops,html.present .gap{margin-top:clamp(18px,3.5vh,44px)}
+html.present .split,html.present #plat,html.present .hrs,html.present .calls{margin-top:clamp(16px,3vh,40px)}
+html.present .ask{margin-top:clamp(18px,4vh,52px)}
+html.present .top,html.present .foot,html.present .cta{display:none}
+html.present .slide{display:none}
+html.present .slide.on{display:flex;flex-direction:column;justify-content:center;min-height:100svh;padding-bottom:76px}
+html.present .sec.on>.line{flex:1;width:100%;display:flex;flex-direction:column;justify-content:center}
+html.present .pbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);border-top:1px solid var(--rule)}
+.prog{display:flex;gap:3px;height:6px}
+.prog i{flex:1;background:var(--rule)}
+.prog i.done{background:var(--c)}
+.pctl{display:flex;align-items:center;gap:8px;padding:8px max(5vw,16px);font-size:16px}
+.pctl span{flex:1;text-align:center;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{min-width:44px;height:44px;border:1px solid var(--rule);border-radius:22px;background:var(--bg);color:var(--ink);font:700 18px Figtree,system-ui,sans-serif;cursor:pointer;padding:0 14px}
+.ib:hover{background:var(--soft)}
+.ib[hidden]{display:none}
+@media(max-width:520px){#fsb{display:none}}
+.prog i{transition:background .4s ease}
+html.present .slide.on{position:relative;z-index:1;background:var(--bg);animation:sfade .45s ease both}
+html.present .slide.out{display:flex;flex-direction:column;justify-content:center;position:fixed;inset:0;z-index:0;padding-bottom:76px;pointer-events:none;animation:sout .4s ease both}
+html.present .sec.out>.line{flex:1;width:100%;display:flex;flex-direction:column;justify-content:center}
+html.present .slide.on .line>*,html.present .slide.on .wrap>*{animation:rin .7s cubic-bezier(.2,.75,.2,1) both}
+html.present[data-dir=prev] .slide.on .line>*,html.present[data-dir=prev] .slide.on .wrap>*{animation-name:rinp}
+html.present .slide.on .line>.stn,html.present[data-dir] .slide.on .line>.stn{animation-name:fadein}
+html.present .slide.on .line>:nth-child(2),html.present .slide.on .wrap>:nth-child(2){animation-delay:.08s}
+html.present .slide.on .line>:nth-child(3){animation-delay:.16s}
+html.present .slide.on .line>:nth-child(4){animation-delay:.24s}
+html.present .slide.on .line>:nth-child(5){animation-delay:.32s}
+html.present .slide.on .stn::before{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+html.present .cover.on .ml{stroke-dasharray:1 1;animation:drawl .45s cubic-bezier(.4,0,.2,1) both;animation-delay:calc(.25s + var(--n)*.09s)}
+html.present .cover.on .map a{animation:fadein .4s ease both;animation-delay:calc(.3s + var(--n)*.09s)}
+@keyframes sfade{from{opacity:0}}
+@keyframes sout{to{opacity:0}}
+@keyframes fadein{from{opacity:0}}
+@keyframes rin{from{opacity:0;transform:translateX(48px)}}
+@keyframes rinp{from{opacity:0;transform:translateX(-48px)}}
+@keyframes pop{from{transform:scale(0)}}
+@keyframes drawl{from{stroke-dashoffset:1}}
+</style>
+<div class="pbar" id="pbar">
+  <div class="prog" id="prog"></div>
+  <div class="pctl">
+    <button class="ib" id="prev" aria-label="Previous slide">←</button>
+    <span id="pcount" aria-live="polite"></span>
+    <button class="ib" id="next" aria-label="Next slide">→</button>
+    <button class="ib" id="fsb" style="font-size:15px" hidden>Full screen</button>
+    <button class="ib" id="exit" style="font-size:15px">Exit</button>
+  </div>
+</div>
+
+<script>
+{
+const root=document.documentElement;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+/* 100-square grid: 15 full, 1 partly filled (15.2%) */
+const g=document.getElementById('grid');
+g.innerHTML=Array.from({length:100},(_,i)=>i<15?'<i class="f"></i>':i===15?'<i class="p"></i>':'<i></i>').join('');
+
+const st=[['market','Market scale','5.79B users','red'],['commerce','Social commerce','$586B in sales','blue'],['acquisition','Acquisition & ROI','83% top channel','amber'],['creators','Creator economy','$5.78 per $1','green'],['platforms','Platform benchmarks','6.2% on LinkedIn','red'],['service','Customer service','4–5 h brand replies','blue'],['ai','AI & operations','87% use gen AI','amber'],['summary','Takeaways','3 actions','green']];
+const box=document.getElementById('map'),svg=document.getElementById('mapsvg');
+const col=c=>`var(--${c})`;
+const draw=()=>{
+  const W=box.clientWidth;if(!W)return;
+  const k=parseFloat(getComputedStyle(root).fontSize)/16||1;
+  const n=st.length,f1=14*k,f2=13*k,lw=10*k,sw=4*k,r=10*k;
+  const seg=(d,c,m)=>`<path d="${d}" pathLength="1" class="ml" style="stroke:${col(c)};--n:${m}" stroke-width="${lw}"/>`;
+  const stn=(s,x,y,t1x,t1y,t2y,anchor)=>`<a href="#${s[0]}" style="--n:${st.indexOf(s)}"><circle cx="${x}" cy="${y}" r="${r}" class="mst" stroke-width="${sw}"/><text x="${t1x}" y="${t1y}" text-anchor="${anchor}" class="mn" style="font-size:${f1}px">${esc(s[1])}</text><text x="${t1x}" y="${t2y}" text-anchor="${anchor}" class="mf" style="font-size:${f2}px">${esc(s[2])}</text></a>`;
+  let out='',H;
+  if(W<760*k){
+    const gap=58*k,x=30*k,y0=34*k;H=y0*2+(n-1)*gap;
+    const Y=i=>y0+i*gap;
+    out+=seg(`M${x},${Y(0)-20*k}L${x},${Y(0)}`,st[0][3],0);
+    for(let i=0;i<n-1;i++)out+=seg(`M${x},${Y(i)}L${x},${Y(i+1)}`,st[i][3],i+1);
+    out+=seg(`M${x},${Y(n-1)}L${x},${Y(n-1)+20*k}`,st[n-1][3],n);
+    st.forEach((s,i)=>{out+=stn(s,x,Y(i),x+26*k,Y(i)-3*k,Y(i)+15*k,'start')});
+  }else{
+    H=300*k;
+    const mx=92*k,step=(W-2*mx)/(n-1),dy=Math.min(80*k,step*.55),yA=H/2-dy/2,yB=H/2+dy/2;
+    const X=i=>mx+i*step,Y=i=>i<4?yA:yB;
+    out+=seg(`M${X(0)-38*k},${yA}L${X(0)},${yA}`,st[0][3],0);
+    for(let i=0;i<n-1;i++){
+      let d;
+      if(i===3){const xm=(X(3)+X(4))/2;d=`M${X(3)},${yA}L${xm-dy/2},${yA}L${xm+dy/2},${yB}L${X(4)},${yB}`}
+      else d=`M${X(i)},${Y(i)}L${X(i+1)},${Y(i+1)}`;
+      out+=seg(d,st[i][3],i+1);
+    }
+    out+=seg(`M${X(n-1)},${yB}L${X(n-1)+38*k},${yB}`,st[n-1][3],n);
+    out+=`<line class="mt" x1="${X(0)-38*k}" y1="${yA-13*k}" x2="${X(0)-38*k}" y2="${yA+13*k}" stroke-width="${sw*1.5}"/><line class="mt" x1="${X(n-1)+38*k}" y1="${yB-13*k}" x2="${X(n-1)+38*k}" y2="${yB+13*k}" stroke-width="${sw*1.5}"/>`;
+    st.forEach((s,i)=>{const x=X(i),y=Y(i),up=i%2===1;out+=stn(s,x,y,x,up?y-40*k:y+34*k,up?y-22*k:y+52*k,'middle')});
+  }
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';svg.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);draw();
+
+const slides=[...document.querySelectorAll('.slide')];
+const prog=document.getElementById('prog'),cnt=document.getElementById('pcount');
+prog.innerHTML=slides.map(s=>`<i style="--c:${s.style.getPropertyValue('--c')||'var(--ink)'}"></i>`).join('');
+let cur=0,fsAuto=false,fsQuiet=false;
+const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
+const fsOn=()=>{const f=root.requestFullscreen||root.webkitRequestFullscreen;if(!f)return Promise.reject();try{return Promise.resolve(f.call(root))}catch(e){return Promise.reject(e)}};
+const fsOff=()=>{const f=document.exitFullscreen||document.webkitExitFullscreen;try{const p=f&&f.call(document);if(p&&p.catch)p.catch(()=>{})}catch(e){}};
+const fsb=document.getElementById('fsb');
+fsb.hidden=!(document.fullscreenEnabled||document.webkitFullscreenEnabled);
+const on=()=>root.classList.contains('present');
+const show=i=>{
+  const nx=Math.max(0,Math.min(slides.length-1,i));
+  if(nx===cur&&slides[cur].classList.contains('on'))return;
+  slides.forEach(s=>s.classList.remove('out'));
+  if(slides[cur]&&slides[cur].classList.contains('on')){const old=slides[cur];old.classList.add('out');setTimeout(()=>old.classList.remove('out'),450)}
+  root.dataset.dir=nx<cur?'prev':'next';
+  cur=nx;
+  slides.forEach((s,j)=>s.classList.toggle('on',j===cur));
+  [...prog.children].forEach((e,j)=>e.classList.toggle('done',j<=cur));
+  cnt.textContent=`${cur+1} / ${slides.length}  ·  ${slides[cur].dataset.t}`;
+  window.scrollTo(0,0);
+};
+const start=i=>{
+  root.classList.add('present');slides.forEach(s=>s.classList.remove('on','out'));cur=-1;show(i);draw();
+  fsOn().then(()=>{fsAuto=true}).catch(()=>{});
+};
+const stop=()=>{
+  const id=slides[cur].id;
+  root.classList.remove('present');slides.forEach(s=>s.classList.remove('on','out'));
+  fsAuto=false;if(fsEl()){fsQuiet=true;fsOff()}
+  draw();document.getElementById(id).scrollIntoView();
+};
+const inView=()=>{let i=0;slides.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.4)i=j});return i};
+document.querySelectorAll('[data-present]').forEach(b=>b.addEventListener('click',()=>start(b.dataset.present===''?inView():+b.dataset.present)));
+document.getElementById('prev').addEventListener('click',()=>show(cur-1));
+document.getElementById('next').addEventListener('click',()=>show(cur+1));
+document.getElementById('exit').addEventListener('click',stop);
+document.addEventListener('keydown',e=>{
+  if(!on()||e.altKey||e.ctrlKey||e.metaKey)return;
+  const k=e.key;
+  if(k==='ArrowRight'||k==='PageDown'||k===' '){e.preventDefault();show(cur+1)}
+  else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){e.preventDefault();show(cur-1)}
+  else if(k==='Home'){e.preventDefault();show(0)}
+  else if(k==='End'){e.preventDefault();show(slides.length-1)}
+  else if(k==='Escape')stop();
+  else if(k==='f'||k==='F')fsToggle();
+});
+const fsChange=()=>{
+  fsb.textContent=fsEl()?'Exit full screen':'Full screen';
+  if(!fsEl()){if(fsAuto&&!fsQuiet&&on())stop();fsAuto=false;fsQuiet=false}
+};
+document.addEventListener('fullscreenchange',fsChange);document.addEventListener('webkitfullscreenchange',fsChange);
+const fsToggle=()=>{if(fsEl()){fsQuiet=true;fsOff()}else fsOn().then(()=>{fsAuto=false}).catch(()=>{})};
+fsb.addEventListener('click',fsToggle);
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(!a||!on())return;
+  const i=slides.findIndex(s=>'#'+s.id===a.getAttribute('href'));
+  if(i>=0){e.preventDefault();show(i)}
+});
+let x0=null,y0=null;
+document.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{
+  if(!on()||x0===null)return;
+  const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)show(cur+(dx<0?1:-1));
+},{passive:true});
+}
+</script>
+</body>
+</html>

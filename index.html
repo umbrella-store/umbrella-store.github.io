@@ -63,7 +63,7 @@ html{scroll-behavior:smooth}
 .hin{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) clamp(32px,5vw,64px);display:flex;flex-direction:column;align-items:center;text-align:center}
 .hlogo{width:clamp(250px,40vw,430px);height:auto;aspect-ratio:1;border-radius:50%;filter:drop-shadow(0 0 40px #e3161f66)}
 .hero p{font-size:clamp(17px,1.6vw,20px);max-width:46ch;margin:18px 0 20px;color:#d3d6de}
-.hcats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:min(640px,100%);margin-bottom:22px}
+.hcats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;width:min(800px,100%);margin-bottom:22px}@media(max-width:560px){.hcats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .hc{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:84px;padding:12px 6px;border-radius:14px;border:1px solid var(--line);background:#111115d9;color:var(--ink);font:700 15px/1.2 var(--bd);cursor:pointer}
 .hc svg{width:34px;height:34px;color:var(--hot);filter:drop-shadow(0 0 6px #e3161f99)}.hc:hover{border-color:var(--red);box-shadow:0 0 20px #e3161f44}
 .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;width:min(640px,100%)}.acts .btn{flex:1 1 220px}
@@ -93,6 +93,7 @@ html{scroll-behavior:smooth}
       <button class="hc" type="button" data-go="Figures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M8 10l4-1.5 4 1.5M9.5 20l2.5-6 2.5 6M7 21h10"/></svg><span data-cati="1">Figures</span></button>
       <button class="hc" type="button" data-go="Trophies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v3M9 16h6v5H9zM7 21h10"/></svg><span data-cati="2">Trophies</span></button>
       <button class="hc" type="button" data-go="Collectibles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg><span data-cati="3">Collectibles</span></button>
+      <button class="hc" type="button" data-go="Light boxes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="9" rx="1.5"/><path d="M7 11.5h10M12 16v4M6 20h12M6 3.5l1 1.8M12 2.5v2M18 3.5l-1 1.8"/></svg><span data-cati="4">Light boxes</span></button>
     </div>
     <div class="acts"><a class="btn" href="#shop" data-i18n="shop_now">Shop now</a><a class="btn wab wa-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11c0 2.4 1.2 4.5 3 6l-.8 4 4.2-2.2c.8.2 1.7.3 2.6.3 5 0 9-3.6 9-8s-4-8-9-8z" fill="currentColor"/></svg><span data-i18n="order_wa">Order on WhatsApp</span></a></div>
   </div>
@@ -206,7 +207,7 @@ const T={
   l_whatsapp:'WhatsApp',l_hours:'Opening hours',l_address:'Address',slogan:'Play more. Live better.',
   close:'Close',prev:'Previous photo',next:'Next photo',
   wa_hello:'Hello! I have a question about your products.',wa_order:(n,p)=>`Hello! I'd like to order: ${n}${p?' ('+p+')':''}`,wa_again:n=>`Hello! Will you have this again: ${n}?`,
-  cats:['Statues','Figures','Trophies','Collectibles']},
+  cats:['Statues','Figures','Trophies','Collectibles','Light boxes']},
  ar:{dir:'rtl',html:'ar',cur:'د.ع',title:'تماثيل ومجسمات وكؤوس الألعاب',
   nav_products:'المنتجات',nav_contact:'تواصل معنا',
   tagline:'تماثيل ومجسمات وكؤوس من ألعابك المفضلة، مثل Resident Evil وغيرها. شاهد الأسعار هنا واطلب برسالة واحدة على واتساب.',
@@ -221,7 +222,7 @@ const T={
   l_whatsapp:'واتساب',l_hours:'أوقات العمل',l_address:'العنوان',slogan:'العب أكثر. عِش أفضل.',
   close:'إغلاق',prev:'الصورة السابقة',next:'الصورة التالية',
   wa_hello:'مرحبًا! لدي سؤال عن منتجاتكم.',wa_order:(n,p)=>`مرحبًا! أود طلب: ${n}${p?' ('+p+')':''}`,wa_again:n=>`مرحبًا! هل سيتوفر هذا المنتج مرة أخرى: ${n}؟`,
-  cats:['تماثيل','مجسمات','كؤوس','مقتنيات']},
+  cats:['تماثيل','مجسمات','كؤوس','مقتنيات','لايت بوكس']},
  ku:{dir:'rtl',html:'ckb',cur:'دینار',title:'پەیکەر و فیگەر و کوپی یارییەکان',
   nav_products:'بەرهەمەکان',nav_contact:'پەیوەندی',
   tagline:'پەیکەر و فیگەر و کوپی یارییە دڵخوازەکانت، وەک Resident Evil و زیاتر. نرخەکان لێرە ببینە و بە یەک نامە لە واتسئەپ داوای بکە.',
@@ -236,26 +237,28 @@ const T={
   l_whatsapp:'واتسئەپ',l_hours:'کاتی کارکردن',l_address:'ناونیشان',slogan:'زیاتر یاری بکە. باشتر بژی.',
   close:'داخستن',prev:'وێنەی پێشوو',next:'وێنەی دواتر',
   wa_hello:'سڵاو! پرسیارێکم هەیە دەربارەی بەرهەمەکانتان.',wa_order:(n,p)=>`سڵاو! دەمەوێت ئەمە داوا بکەم: ${n}${p?' ('+p+')':''}`,wa_again:n=>`سڵاو! ئەم بەرهەمە دووبارە دێتەوە؟ ${n}`,
-  cats:['پەیکەر','فیگەر','کوپ','کۆکراوەکان']}
+  cats:['پەیکەر','فیگەر','کوپ','کۆکراوەکان','لایت بۆکس']}
 };
-const CATS=['Statues','Figures','Trophies','Collectibles'];
+const CATS=['Statues','Figures','Trophies','Collectibles','Light boxes'];
 /* words the owner may type in the Category column, in any of the three languages */
 const CAT_WORDS=[
  ['statue','statues','bust','تمثال','تماثيل','پەیکەر','پەیکەرەکان'],
  ['figure','figures','figurine','figurines','action figure','مجسم','مجسمات','فيكر','فيگر','فیگەر','فیگەرەکان'],
  ['trophy','trophies','كأس','كؤوس','جائزة','كوب','کوپ','کوپەکان','خەڵات'],
- ['collectible','collectibles','other','مقتنيات','أخرى','کۆکراوە','کۆکراوەکان','هیتر']];
+ ['collectible','collectibles','other','مقتنيات','أخرى','کۆکراوە','کۆکراوەکان','هیتر'],
+ ['light box','light boxes','lightbox','lightboxes','light','lights','lamp','led','لايت بوكس','لايتبوكس','صندوق إضاءة','صناديق إضاءة','إضاءة','لایت بۆکس','لایتبۆکس','لایت','گڵۆپ']];
 const LANGW={ar:['ar','arabic','عربي','عربی','العربية'],ku:['ku','ckb','kurdish','kurdi','کوردی','كوردي']};
 const ICON={
   statue:'<circle cx="12" cy="5.5" r="2.6"/><path d="M6.5 14.5c.6-2.8 2.8-4.3 5.5-4.3s4.9 1.5 5.5 4.3z"/><path d="M8.5 14.5h7v3.5h-7zM6 21h12l-1-3H7z"/>',
   figure:'<circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M8 10l4-1.5 4 1.5M9.5 20l2.5-6 2.5 6M7 21h10"/>',
   trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v3M9 16h6v5H9zM7 21h10"/>',
-  box:'<path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/>'};
-const KINDS=['statue','figure','trophy','box'];
+  box:'<path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/>',
+  light:'<rect x="3" y="7" width="18" height="9" rx="1.5"/><path d="M7 11.5h10M12 16v4M6 20h12M6 3.5l1 1.8M12 2.5v2M18 3.5l-1 1.8"/>'};
+const KINDS=['statue','figure','trophy','box','light'];
 
 let lang='en',L=T.en,products=[],ready=false,failed=false,q='',cat='All',sort='new',cur=null;
 
-function canonCat(c){const v=low(c);if(!v)return'';for(let i=0;i<4;i++)if(CAT_WORDS[i].includes(v))return CATS[i];return String(c).trim()}
+function canonCat(c){const v=low(c);if(!v)return'';for(let i=0;i<CATS.length;i++)if(CAT_WORDS[i].includes(v))return CATS[i];return String(c).trim()}
 const catLabel=c=>{const i=CATS.indexOf(c);return i<0?c:L.cats[i]};
 const pName=p=>p.names[lang]||p.names.en;
 const pDesc=p=>p.descs[lang]||p.descs.en;
@@ -263,7 +266,7 @@ const money=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:2})+' '+L
 const onSale=p=>p.price>0&&p.old>p.price;
 const pct=p=>Math.round((1-p.price/p.old)*100);
 const priceHTML=p=>p.price>0?`<span>${esc(money(p.price))}</span>${onSale(p)?`<s>${esc(money(p.old))}</s>`:''}`:esc(L.ask_price);
-function kind(p){const i=CATS.indexOf(p.category);if(i>=0)return KINDS[i];const t=low(p.category+' '+p.names.en);return /troph|award|cup|medal/.test(t)?'trophy':/statue|bust|diorama|sculpt/.test(t)?'statue':/figur|action|toy|doll/.test(t)?'figure':'box'}
+function kind(p){const i=CATS.indexOf(p.category);if(i>=0)return KINDS[i];const t=low(p.category+' '+p.names.en);return /light|lamp|led/.test(t)?'light':/troph|award|cup|medal/.test(t)?'trophy':/statue|bust|diorama|sculpt/.test(t)?'statue':/figur|action|toy|doll/.test(t)?'figure':'box'}
 const ico=k=>`<svg class="ph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]||ICON.box}</svg>`;
 function waLink(text){let d=String(SHOP.whatsapp).replace(/\D/g,'');if(!d)return'';if(d.startsWith('00'))d=d.slice(2);else if(d.startsWith('0'))d='964'+d.slice(1);return'https://wa.me/'+d+(text?'?text='+encodeURIComponent(text):'')}
 function photoURL(u){

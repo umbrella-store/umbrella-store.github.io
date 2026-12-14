@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "name": "Resident Evil light box",
+      "name_ar": "لايت بوكس Resident Evil",
+      "name_ku": "لایت بۆکسی رێزیدنت ئیڤڵ",
+      "price": 15000,
+      "old_price": 20000,
+      "left": 3,
+      "category": "Collectibles",
+      "photo": "resident-evil-light-box.jpg",
+      "description": "High-quality Resident Evil logo light box. Great for a gaming room, desk or shelf.",
+      "description_ar": "لايت بوكس بشعار Resident Evil بجودة عالية. مناسب لغرفة الألعاب أو المكتب أو الرف.",
+      "description_ku": "لایت بۆکسی لۆگۆی رێزیدنت ئیڤڵ بە کوالێتی بەرز. گونجاوە بۆ ژووری یاری، مێز یان ڕەفە.",
+      "in_stock": true
+    }
+  ]
+}
